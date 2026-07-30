@@ -22,7 +22,7 @@ GENE_CONFIG = {
         'gene_length': 1714    # Typical ureC gene length (bp)
     },
     'cynS': {
-        'similarity': 55,      # Similarity threshold (%)
+        'similarity': 42.31,      # Similarity threshold (%)
         'query_cover': 50,     # Query coverage threshold (%)
         'evalue': 1e-5,        # E-value threshold
         'database': 'cynS.dmnd',
