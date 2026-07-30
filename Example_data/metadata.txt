@@ -1,0 +1,7 @@
+SampleID	Group
+PREW15S	UP
+PREW4S	UP
+PREW20B	UP
+PREW14S	down
+PREW10S	down
+PREW9S	down

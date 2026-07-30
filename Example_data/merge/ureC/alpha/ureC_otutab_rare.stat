@@ -1,0 +1,14 @@
+     12300  Reads (12.3k)
+         6  Samples
+      1112  OTUs
+
+      6672  Counts
+      3041  Count  =0  (45.6%)
+      1197  Count  =1  (17.9%)
+       173  Count >=10 (2.6%)
+
+        71  OTUs found in all samples (6.4%)
+        71  OTUs found in 90% of samples (6.4%)
+       740  OTUs found in 50% of samples (66.5%)
+
+Sample sizes: min 2050, lo 2050, med 2050, mean 2050.0, hi 2050, max 2050

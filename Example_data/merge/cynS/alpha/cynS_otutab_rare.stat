@@ -1,0 +1,14 @@
+       768  Reads (768)
+         6  Samples
+       144  OTUs
+
+       864  Counts
+       513  Count  =0  (59.4%)
+       155  Count  =1  (17.9%)
+         1  Count >=10 (0.1%)
+
+         2  OTUs found in all samples (1.4%)
+         2  OTUs found in 90% of samples (1.4%)
+        66  OTUs found in 50% of samples (45.8%)
+
+Sample sizes: min 128, lo 128, med 128, mean 128.0, hi 128, max 128

@@ -1,0 +1,9 @@
+=== START 2026-07-31 05:43:37 START ===
+2026-07-31 05:43:37 Success -> echo "Starting parallel processing of all samples"
+2026-07-31 05:44:47 Success -> sh /project/wujp/zbs/nosZ/ninth_paper_20260307/pipeline/fin_fq/shell/PREW20B.sh
+2026-07-31 05:45:11 Success -> sh /project/wujp/zbs/nosZ/ninth_paper_20260307/pipeline/fin_fq/shell/PREW4S.sh
+2026-07-31 05:45:17 Success -> sh /project/wujp/zbs/nosZ/ninth_paper_20260307/pipeline/fin_fq/shell/PREW14S.sh
+2026-07-31 05:45:30 Success -> sh /project/wujp/zbs/nosZ/ninth_paper_20260307/pipeline/fin_fq/shell/PREW10S.sh
+2026-07-31 05:45:42 Success -> sh /project/wujp/zbs/nosZ/ninth_paper_20260307/pipeline/fin_fq/shell/PREW9S.sh
+2026-07-31 05:46:05 Success -> sh /project/wujp/zbs/nosZ/ninth_paper_20260307/pipeline/fin_fq/shell/PREW15S.sh
+=== END 2026-07-31 05:43:37 END ===

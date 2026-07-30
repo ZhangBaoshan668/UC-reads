@@ -1,0 +1,54 @@
+======================================================================
+ureC and cynS Gene Analysis Summary Report
+======================================================================
+
+Analysis time: Fri Jul 31 05:48:19 AM CST 2026
+Input directory: /project/wujp/zbs/nosZ/ninth_paper_20260307/pipeline/fin_fq/raw_data
+Output directory: /project/wujp/zbs/nosZ/ninth_paper_20260307/pipeline/fin_fq
+Number of samples: 6
+Sample list: PREW15S, PREW4S, PREW20B, PREW14S, PREW10S, PREW9S
+
+Gene Analysis Parameters:
+--------------------------------------------------
+
+ureC:
+  - Similarity threshold: 73.33%
+  - Query coverage: 50%
+  - E-value threshold: 1e-05
+  - Clustering threshold: 0.86
+  - Database: ureC.dmnd
+  - Gene length: 1714 bp
+
+  Sample statistics:
+    - PREW15S: 8362 sequences
+    - PREW4S: 4795 sequences
+    - PREW20B: 3539 sequences
+    - PREW14S: 5149 sequences
+    - PREW10S: 5833 sequences
+    - PREW9S: 6876 sequences
+
+cynS:
+  - Similarity threshold: 42.31%
+  - Query coverage: 50%
+  - E-value threshold: 1e-05
+  - Clustering threshold: 0.81
+  - Database: cynS.dmnd
+  - Gene length: 454 bp
+
+  Sample statistics:
+    - PREW15S: 1618 sequences
+    - PREW4S: 451 sequences
+    - PREW20B: 198 sequences
+    - PREW14S: 589 sequences
+    - PREW10S: 744 sequences
+    - PREW9S: 722 sequences
+
+======================================================================
+Output File Description:
+--------------------------------------------------
+1. Results for each sample: /project/wujp/zbs/nosZ/ninth_paper_20260307/pipeline/fin_fq/[sample_name]/
+2. Merged results: /project/wujp/zbs/nosZ/ninth_paper_20260307/pipeline/fin_fq/merge/[gene_type]/
+3. Diversity analysis: /project/wujp/zbs/nosZ/ninth_paper_20260307/pipeline/fin_fq/merge/[gene_type]/alpha/, beta/
+4. Species classification: /project/wujp/zbs/nosZ/ninth_paper_20260307/pipeline/fin_fq/merge/[gene_type]/taxonomy/
+5. Visualization charts: PDF files in each analysis directory
+======================================================================
